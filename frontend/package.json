@@ -1,0 +1,38 @@
+{
+  "name": "y2flex-frontend",
+  "version": "1.0.0",
+  "description": "Y2-Flex - Logistics & Recruitment Platform",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "axios": "^1.6.2",
+    "zustand": "^4.4.0",
+    "react-query": "^3.39.3",
+    "tailwindcss": "^3.3.6",
+    "i18next": "^23.7.6",
+    "react-i18next": "^13.5.0",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^4.12.0",
+    "react-helmet-async": "^2.0.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.8",
+    "tailwindcss": "^3.3.6",
+    "postcss": "^8.4.32",
+    "autoprefixer": "^10.4.16"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext ts,tsx",
+    "format": "prettier --write src"
+  }
+}
